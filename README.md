@@ -21,6 +21,6 @@ This repository includes four simple, functional game implementations:
 Clone the repository and install the required dependencies using pip:
 
 ```bash
-git clone simple_python_games (https://github.com/WinsWebsA/simple_python_games.git)
+git clone https://github.com/WinsWebsA/simple_python_games.git
 cd simple_python_games
 pip install -r requirements.txt
